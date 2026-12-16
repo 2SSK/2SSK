@@ -25,12 +25,12 @@
 
 | Repository                                                             | Description                                                                                          | Primary Language | Stars | Forks | Last Updated                                   |
 | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------- | ----- | ----- | ---------------------------------------------- |
-| [dot-files](https://github.com/2SSK/dot-files) | i3/sway dotfiles | QML | 264 | 17 | <span title="Dec 15, 2026">Today</span> |
-| [ansible-linux-system](https://github.com/2SSK/ansible-linux-system) | Ansible script to setup my linux system environment | Shell | 13 | 0 | <span title="Dec 13, 2026">2 days ago</span> |
+| [dot-files](https://github.com/2SSK/dot-files) | i3/sway dotfiles | QML | 264 | 17 | <span title="Dec 15, 2026">1 day ago</span> |
+| [ansible-linux-system](https://github.com/2SSK/ansible-linux-system) | Ansible script to setup my linux system environment | Shell | 13 | 0 | <span title="Dec 13, 2026">3 days ago</span> |
 | [patchops](https://github.com/2SSK/patchops) | Self-contained Linux patch governance platform — Aptly snapshot promotion, AWX-orchestrated Ansib... | Shell | 10 | 0 | <span title="Aug 31, 2026">3 months ago</span> |
 | [Homelab](https://github.com/2SSK/Homelab) | Personal homelab configurations and dotfiles for managing Ubuntu server. | Shell | 7 | 0 | <span title="Nov 03, 2026">1 month ago</span> |
 | [autoupd](https://github.com/2SSK/autoupd) | A simple CLI too to automatically update system packages using your Linux distro's package manage... | Go | 7 | 0 | <span title="Jun 07, 2026">6 months ago</span> |
-| [pgterm](https://github.com/2SSK/pgterm) | pgterm is a quiet, vim-native PostgreSQL shell for DevOps and SRE work, so you never open a GUI t... | Go | 2 | 0 | <span title="Dec 12, 2026">3 days ago</span> |
+| [pgterm](https://github.com/2SSK/pgterm) | pgterm is a quiet, vim-native PostgreSQL shell for DevOps and SRE work, so you never open a GUI t... | Go | 2 | 0 | <span title="Dec 12, 2026">4 days ago</span> |
 | [simple-temporal](https://github.com/2SSK/simple-temporal) | A production-ready Express.js API server with integrated Temporal workflow support, featuring aut... | TypeScript | 2 | 0 | <span title="Jul 16, 2026">5 months ago</span> |
 | [munsi](https://github.com/2SSK/munsi) | Personal money, people khata and business hisaab in one Android app — English & हिन्दी. Expo + Su... | TypeScript | 0 | 0 | <span title="Dec 10, 2026">6 days ago</span> |
 | [screen-pilot](https://github.com/2SSK/screen-pilot) | Let an AI agent operate one window you choose on your sway desktop (MCP server) | Go | 0 | 0 | <span title="Dec 02, 2026">14 days ago</span> |
