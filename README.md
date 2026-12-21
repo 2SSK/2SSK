@@ -25,16 +25,16 @@
 
 | Repository                                                             | Description                                                                                          | Primary Language | Stars | Forks | Last Updated                                   |
 | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------- | ----- | ----- | ---------------------------------------------- |
-| [dot-files](https://github.com/2SSK/dot-files) | i3/sway dotfiles | Shell | 264 | 15 | <span title="Dec 20, 2026">Today</span> |
-| [ansible-linux-system](https://github.com/2SSK/ansible-linux-system) | Ansible script to setup my linux system environment | Shell | 13 | 0 | <span title="Dec 13, 2026">7 days ago</span> |
+| [dot-files](https://github.com/2SSK/dot-files) | i3/sway dotfiles | Shell | 264 | 15 | <span title="Dec 20, 2026">1 day ago</span> |
+| [ansible-linux-system](https://github.com/2SSK/ansible-linux-system) | Ansible script to setup my linux system environment | Shell | 13 | 0 | <span title="Dec 13, 2026">8 days ago</span> |
 | [patchops](https://github.com/2SSK/patchops) | Self-contained Linux patch governance platform — Aptly snapshot promotion, AWX-orchestrated Ansib... | Shell | 10 | 0 | <span title="Aug 31, 2026">3 months ago</span> |
 | [Homelab](https://github.com/2SSK/Homelab) | Personal homelab configurations and dotfiles for managing Ubuntu server. | Shell | 7 | 0 | <span title="Nov 03, 2026">1 month ago</span> |
 | [autoupd](https://github.com/2SSK/autoupd) | A simple CLI too to automatically update system packages using your Linux distro's package manage... | Go | 7 | 0 | <span title="Jun 07, 2026">6 months ago</span> |
-| [pgterm](https://github.com/2SSK/pgterm) | pgterm is a quiet, vim-native PostgreSQL shell for DevOps and SRE work, so you never open a GUI t... | Go | 2 | 0 | <span title="Dec 12, 2026">8 days ago</span> |
+| [pgterm](https://github.com/2SSK/pgterm) | pgterm is a quiet, vim-native PostgreSQL shell for DevOps and SRE work, so you never open a GUI t... | Go | 2 | 0 | <span title="Dec 12, 2026">9 days ago</span> |
 | [simple-temporal](https://github.com/2SSK/simple-temporal) | A production-ready Express.js API server with integrated Temporal workflow support, featuring aut... | TypeScript | 2 | 0 | <span title="Jul 16, 2026">5 months ago</span> |
-| [munsi](https://github.com/2SSK/munsi) | Personal money, people khata and business hisaab in one Android app — English & हिन्दी. Expo + Su... | TypeScript | 0 | 0 | <span title="Dec 10, 2026">10 days ago</span> |
-| [screen-pilot](https://github.com/2SSK/screen-pilot) | Let an AI agent operate one window you choose on your sway desktop (MCP server) | Go | 0 | 0 | <span title="Dec 02, 2026">18 days ago</span> |
-| [demoreel](https://github.com/2SSK/demoreel) | Turn one spec into a narrated demo video, an editable slide deck and a shareable player page | Go | 0 | 0 | <span title="Dec 02, 2026">18 days ago</span> |
+| [munsi](https://github.com/2SSK/munsi) | Personal money, people khata and business hisaab in one Android app — English & हिन्दी. Expo + Su... | TypeScript | 0 | 0 | <span title="Dec 10, 2026">11 days ago</span> |
+| [screen-pilot](https://github.com/2SSK/screen-pilot) | Let an AI agent operate one window you choose on your sway desktop (MCP server) | Go | 0 | 0 | <span title="Dec 02, 2026">19 days ago</span> |
+| [demoreel](https://github.com/2SSK/demoreel) | Turn one spec into a narrated demo video, an editable slide deck and a shareable player page | Go | 0 | 0 | <span title="Dec 02, 2026">19 days ago</span> |
 | [tops](https://github.com/2SSK/tops) | A Go-based CLI for safely deploying, managing, and troubleshooting self-hosted Temporal clusters. | Go | 0 | 0 | <span title="Nov 12, 2026">1 month ago</span> |
 | [VPSLAB](https://github.com/2SSK/VPSLAB) | Disposable Ubuntu 24.04 servers in Docker that behave like fresh VPSes, for deploying and testing... | Shell | 0 | 0 | <span title="Nov 07, 2026">1 month ago</span> |
 | [nginx-load-balancer-lab](https://github.com/2SSK/nginx-load-balancer-lab) | Active-passive HA lab with nginx, keepalived (VRRP), a Go backend, and a full observability stack... | Go | 0 | 0 | <span title="Oct 10, 2026">2 months ago</span> |
